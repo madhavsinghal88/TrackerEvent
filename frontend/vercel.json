@@ -1,0 +1,14 @@
+{
+  "name": "event-platform-frontend",
+  "version": "1.0.0",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_API_URL": {
+      "type": "url",
+      "value": "https://your-backend-app.onrender.com"
+    }
+  }
+}

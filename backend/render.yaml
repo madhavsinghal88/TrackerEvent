@@ -1,0 +1,15 @@
+{
+  "name": "event-platform-backend",
+  "description": "FastAPI backend for event aggregation platform",
+  "repository": "https://github.com/yourusername/event-platform",
+  "buildCommand": "pip install -r requirements.txt",
+  "startCommand": "uvicorn main:app --host 0.0.0.0 --port $PORT",
+  "env": {
+    "DATABASE_URL": {
+      "type": "url",
+      "value": "postgresql://user:pass@host:5432/db"
+    }
+  },
+  "regions": ["mumbai", "singapore"],
+  "plans": ["free"]
+}
